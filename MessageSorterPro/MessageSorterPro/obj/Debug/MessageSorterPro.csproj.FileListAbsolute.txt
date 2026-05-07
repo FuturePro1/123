@@ -1,0 +1,15 @@
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\bin\Debug\MessageSorterPro.exe.config
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\bin\Debug\MessageSorterPro.exe
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\bin\Debug\MessageSorterPro.pdb
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MessageSorterPro.csproj.AssemblyReference.cache
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MainWindow.g.cs
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\App.g.cs
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MessageSorterPro_MarkupCompile.cache
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MessageSorterPro_MarkupCompile.lref
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MainWindow.baml
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MessageSorterPro.g.resources
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MessageSorterPro.Properties.Resources.resources
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MessageSorterPro.csproj.GenerateResource.cache
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MessageSorterPro.csproj.CoreCompileInputs.cache
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MessageSorterPro.exe
+C:\Users\ska\Desktop\пз бд\MessageSorterPro\MessageSorterPro\obj\Debug\MessageSorterPro.pdb

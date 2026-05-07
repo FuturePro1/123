@@ -1,0 +1,65 @@
+﻿<Window x:Class="MessageSorterPro.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MessageSorterPro"
+        mc:Ignorable="d"
+        Title="MessageSorterPro" Height="450" Width="600">
+
+    <!-- Привязка DataContext к нашему ViewModel -->
+    <Window.DataContext>
+        xmlns:local="clr-namespace:MessageSorterPro"
+    </Window.DataContext>
+
+    <Grid Margin="10">
+
+        <!-- Верхняя панель с фильтрами -->
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+
+            <!-- Сортировка -->
+            <StackPanel Margin="0,0,20,0">
+                <TextBlock Text="Сортировка:" FontWeight="Bold"/>
+                <ComboBox x:Name="cmbSort"
+                          ItemsSource="{Binding SortOptions}"
+                          SelectedItem="{Binding SelectedSortOption}"
+                          Width="150"/>
+            </StackPanel>
+
+            <!-- Фильтр по пользователю -->
+            <StackPanel>
+                <TextBlock Text="Фильтр по пользователю:" FontWeight="Bold"/>
+                <ComboBox x:Name="cmbUserFilter"
+                          ItemsSource="{Binding UserOptions}"
+                          SelectedItem="{Binding SelectedUserFilter}"
+                          Width="150"/>
+            </StackPanel>
+
+            <!-- Кнопка применения (опционально, так как привязки уже работают в реальном времени) -->
+            <Button Content="Применить" 
+                     Command="{Binding ApplyFiltersCommand}" 
+                     Margin="20,0,0,0" 
+                     Width="100"/>
+
+            <!-- Счетчик сообщений -->
+            <TextBlock Text="{Binding MessageCount}" 
+                        FontSize="16" 
+                        FontWeight="Bold" 
+                        VerticalAlignment="Center" 
+                        Margin="20,0,0,0"/>
+
+        </StackPanel>
+
+        <!-- Список сообщений -->
+        <ListView x:Name="lvMessages" ItemsSource="{Binding FilteredMessages}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Отправитель" DisplayMemberBinding="{Binding Sender}" Width="150"/>
+                    <GridViewColumn Header="Текст" DisplayMemberBinding="{Binding Text}" Width="350"/>
+                    <GridViewColumn Header="Дата" DisplayMemberBinding="{Binding Date, StringFormat={}{0:dd.MM.yyyy HH:mm}}" Width="150"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+    </Grid>
+</Window>
